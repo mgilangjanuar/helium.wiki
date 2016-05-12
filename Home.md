@@ -1,1 +1,1 @@
-Welcome to the helium wiki!
+## [Guide Started](https://github.com/mgilangjanuar/helium/wiki/Guide-Started)
